@@ -14,3 +14,6 @@ creditcard.csv
 
 # Lab 3: weights of individual runs stay local (only lab3_model.pt is committed)
 lab3/runs/*/model.pt
+
+# Lab 4: ONNX models are rebuilt by lab4.py and not committed
+lab4/*.onnx
